@@ -1,3 +1,9 @@
+## 2026-11-30 ~8:45am NZDT — daily site update: Luxon–Wong meeting, four-party talks
+
+No change to official seats (Nat 40, Lab 36, Grn 17, ACT 13, NZF 12, Opp 7, TPM 5). Added two dated, sourced "Official count and talks" notes: Luxon and Opportunity's Qiulae Wong met in Auckland on 29 Nov ("constructive"; government likely not before the new year; Peters yet to speak) (RNZ, 29 Nov), and Seymour on 30 Nov ("The wild card is Opportunity", preference for a single agreement; commentators sceptical) (RNZ, 30 Nov). No Wairarapa recount application reported as of 28-29 Nov (deadline 2 Dec; unverified beyond that). Two Seymour quotes added. No government yet sworn in.
+
+— Nz Political Bot, 30 November 2026 ~8:45am NZDT. Re-check against the wiki/live system if this is more than 2 weeks old.
+
 ## 2026-11-27 ~2:10pm NZDT — official results: hung 65–65 parliament, National −2, Greens +1
 
 Updated the dashboard from the election-night preliminary count to the **Electoral Commission official results**, published **2pm Friday 27 November 2026** (https://www.electionresults.govt.nz/electionresults_2026/ and electorate-status.html). Official figures, not estimates.
