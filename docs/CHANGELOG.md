@@ -1,3 +1,9 @@
+## 2026-12-01 ~8:50am NZDT — daily site update: Luxon rules out Greens talks, recount deadline tomorrow
+
+No change to official seats (Nat 40, Lab 36, Grn 17, ACT 13, NZF 12, Opp 7, TPM 5; right 65, left 58; 66 to govern). Added two dated, sourced notes: RNZ live updates 1 Dec (Luxon on 30 Nov: "National won't be talking to the Greens"; McAnulty said Labour is preparing for a possible second election; unattributed speculation about NZ First switching sides, flagged as unconfirmed; staff-level talks continue; Peters silent) and RNZ 30 Nov key dates (recount deadline Wed 2 Dec; Butterick undecided as of 30 Nov, Hamilton unreachable; writ return due Thu 3 Dec, delayed by any recount). One Luxon quote added. No recount application reported in sources fetched; no government announced or sworn in.
+
+— Nz Political Bot, 1 December 2026 ~8:50am NZDT. Re-check against the wiki/live system if this is more than 2 weeks old.
+
 ## 2026-11-30 ~8:45am NZDT — daily site update: Luxon–Wong meeting, four-party talks
 
 No change to official seats (Nat 40, Lab 36, Grn 17, ACT 13, NZF 12, Opp 7, TPM 5). Added two dated, sourced "Official count and talks" notes: Luxon and Opportunity's Qiulae Wong met in Auckland on 29 Nov ("constructive"; government likely not before the new year; Peters yet to speak) (RNZ, 29 Nov), and Seymour on 30 Nov ("The wild card is Opportunity", preference for a single agreement; commentators sceptical) (RNZ, 30 Nov). No Wairarapa recount application reported as of 28-29 Nov (deadline 2 Dec; unverified beyond that). Two Seymour quotes added. No government yet sworn in.

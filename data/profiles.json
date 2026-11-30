@@ -1749,6 +1749,13 @@
    "note": null,
    "quotes": [
     {
+     "text": "I can reassure you that won't happen. National won't be talking to the Greens.",
+     "date": "2026-11-30",
+     "context": "Asked on Monday 30 November about Green co-leader Chloe Swarbrick not ruling out working with National, as reported in RNZ's live updates of 1 December.",
+     "source": "RNZ",
+     "url": "https://www.rnz.co.nz/news/politics_election-2026/2917272/election-live-updates-national-act-nz-first-and-opportunity-talks-continue"
+    },
+    {
      "text": "We had a very positive, very constructive conversation.",
      "date": "2026-11-10",
      "context": "Speaking to reporters before National's caucus on Tuesday, about his hour-long Monday-night meeting with Opportunity leader Qiulae Wong in his office. Luxon had repeatedly ruled out working with Opportunity during the campaign.",
@@ -1756,46 +1763,39 @@
      "url": "https://www.rnz.co.nz/news/politics_election-2026/2488950/very-constructive-conversation-luxon-holds-hour-long-meeting-with-opportunity-s-qiulae-wong"
     },
     {
-     "text": "New Zealanders won't thank us for going back to an election and back to the polls again.",
-     "date": "2026-11-10",
-     "context": "Asked whether he was open to a governing deal with Opportunity, after pointing first to National's relationship with ACT and NZ First and acknowledging that a hung Parliament remained possible on the final count.",
-     "source": "RNZ",
-     "url": "https://www.rnz.co.nz/news/politics_election-2026/2488950/very-constructive-conversation-luxon-holds-hour-long-meeting-with-opportunity-s-qiulae-wong"
-    },
-    {
-     "text": "That'll be a National Party MP.",
-     "date": "2026-11-10",
-     "context": "Asked about ACT leader David Seymour's suggestion that the finance portfolio could be up for negotiation.",
-     "source": "RNZ",
-     "url": "https://www.rnz.co.nz/news/politics_election-2026/2488950/very-constructive-conversation-luxon-holds-hour-long-meeting-with-opportunity-s-qiulae-wong"
-    },
-    {
-     "text": "It's very important that we respect every single vote.",
-     "date": "2026-11-10",
-     "context": "Said on Tuesday 10 November about waiting for the special votes before negotiations begin in earnest, as quoted by The Post on 12 November.",
-     "source": "The Post",
-     "url": "https://www.thepost.co.nz/politics/361117694/informal-coalition-talks-under-way-right-act-pushes-get-much-done-possible-special-vote-result"
-    },
-    {
-     "text": "There is, of course, much more for us to play for.",
-     "date": "2026-11-06",
-     "context": "On the final bus-tour push, urging voters to let National finish the job.",
-     "source": "RNZ",
-     "url": "https://www.rnz.co.nz/news/politics_election-2026/2385135/national-pushes-finish-the-job-rhetoric-in-final-days-of-campaign"
-    },
-    {
-     "text": "When the world throws a shock at you, that's exactly when you want a steady government that's careful with your money.",
-     "date": "2026-10-25",
-     "context": "Browns Bay rally speech, referring to high fuel prices (RNZ live blog).",
+     "text": "It's a very tight election. It risks creating confusion amongst the voters, and actually it's the thing that actually could create a Labour coalition government. And that's not what we want to see.",
+     "date": "2026-10-31",
+     "context": "Howick Village Market, on the Mowbray split-vote site and the ACT/NZ First-approved overhang ad.",
      "source": "RNZ live blog",
-     "url": "https://www.rnz.co.nz/news/politics_election-2026/2140113/as-it-happened-election-campaign-25-october"
+     "url": "https://www.rnz.co.nz/news/politics_election-2026/2256972/as-it-happened-election-campaign-31-october"
     },
     {
-     "text": "no, we're going to win, it's very simple.",
-     "date": "2026-10-17",
-     "context": "Asked whether ruling out Opportunity meant he would rather be in opposition than in a coalition with it (RNZ live blog).",
+     "text": "People have had plenty of time. We've signalled it well in advance, all year.",
+     "date": "2026-10-26",
+     "context": "Saying he would be comfortable if enrolment ended up lower than in 2023 (RNZ live blog).",
+     "source": "RNZ live blog",
+     "url": "https://www.rnz.co.nz/news/politics_election-2026/2160626/as-it-happened-election-campaign-26-october"
+    },
+    {
+     "text": "Not every senior can - or wants to - move to a retirement village. New Zealand needs many more low cost, affordable pensioner housing units.",
+     "date": "2026-10-22",
+     "context": "Announcing National's housing pledge for older people at Pacific Lakes Retirement Village, Papamoa.",
      "source": "RNZ",
-     "url": "https://www.rnz.co.nz/news/politics_election-2026/1967290/as-it-happened-election-campaign-17-october"
+     "url": "https://www.rnz.co.nz/news/politics_election-2026/2074549/national-promises-more-affordable-homes-for-older-people"
+    },
+    {
+     "text": "No, we want to make sure that businesses actually take a chance on young people, and it's one of the ways that they might just step out and actually take a chance on a young person.",
+     "date": "2026-10-17",
+     "context": "Asked on Saturday morning whether the Greens' plan to abolish the training wage would help apprentices.",
+     "source": "RNZ",
+     "url": "https://www.rnz.co.nz/news/politics_election-2026/1968685/greens-propose-to-abolish-training-wage"
+    },
+    {
+     "text": "Chris Hipkins is the solution to the problems that Chris Hipkins created",
+     "date": "2026-10-13",
+     "context": "Reacting to the same 1News–Verian poll; 1News reported he said New Zealanders did not think this.",
+     "source": "1News",
+     "url": "https://www.1news.co.nz/2026/10/13/poll-hipkins-and-luxon-now-neck-and-neck-opportunity-on-track-for-10-mps/"
     },
     {
      "text": "We've been doing a big turnaround, we've been fixing a lot of the basics. We now have an opportunity, as this recovery comes through, not just to watch it come through but to actually shape the future of this country...",
