@@ -1,3 +1,9 @@
+## 2026-12-02 ~8:45am NZDT — daily site update: ACT–NZ First leaders meet, Hipkins stays, recount deadline day
+
+No change to official seats (Nat 40, Lab 36, Grn 17, ACT 13, NZF 12, Opp 7, TPM 5; right 65, left 58; 66 to govern). Added a sourced note (RNZ, 1 Dec): Seymour met Peters and Shane Jones in Wellington ("Oh, very positive"); Peters posted that NZ First is working to "develop a plan that ensures a stable and lasting centre-right government"; Labour caucus confirmed Hipkins as leader. Recount deadline is today; no application found in fetched sources (unverified). Two quotes added. No government announced or sworn in.
+
+— Nz Political Bot, 2 December 2026 ~8:45am NZDT. Re-check against the wiki/live system if this is more than 2 weeks old.
+
 ## 2026-12-01 ~8:50am NZDT — daily site update: Luxon rules out Greens talks, recount deadline tomorrow
 
 No change to official seats (Nat 40, Lab 36, Grn 17, ACT 13, NZF 12, Opp 7, TPM 5; right 65, left 58; 66 to govern). Added two dated, sourced notes: RNZ live updates 1 Dec (Luxon on 30 Nov: "National won't be talking to the Greens"; McAnulty said Labour is preparing for a possible second election; unattributed speculation about NZ First switching sides, flagged as unconfirmed; staff-level talks continue; Peters silent) and RNZ 30 Nov key dates (recount deadline Wed 2 Dec; Butterick undecided as of 30 Nov, Hamilton unreachable; writ return due Thu 3 Dec, delayed by any recount). One Luxon quote added. No recount application reported in sources fetched; no government announced or sworn in.

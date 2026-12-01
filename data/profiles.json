@@ -2131,6 +2131,13 @@
    "note": null,
    "quotes": [
     {
+     "text": "As I indicated last week, I will consider my own future once a government has been formed.",
+     "date": "2026-12-01",
+     "context": "Written statement after Labour's caucus confirmed his leadership, as reported in RNZ's 1 December live updates.",
+     "source": "RNZ",
+     "url": "https://www.rnz.co.nz/news/politics_election-2026/2917272/election-live-updates-winston-peters-breaks-post-election-silence-backs-centre-right-government"
+    },
+    {
      "text": "Absolutely not.",
      "date": "2026-11-10",
      "context": "Ruling out a shared premiership with Te Pāti Māori co-leader Rawiri Waititi, as reported by The Spinoff in its 10 November round-up of post-election positioning. The same report said he had also ruled out giving Te Pāti Māori ministerial portfolios, or the Greens any justice or police-related portfolio.",
@@ -2138,46 +2145,39 @@
      "url": "https://thespinoff.co.nz/politics/10-11-2026/how-the-parties-are-positioned-ahead-of-coalition-negotiations"
     },
     {
-     "text": "It all comes down to a question of how.",
-     "date": "2026-11-10",
-     "context": "On Opportunity's bottom line of phasing out bottom trawling, which The Spinoff reported was the policy that most concerned him, while noting Labour also regards the practice as harmful.",
-     "source": "The Spinoff",
-     "url": "https://thespinoff.co.nz/politics/10-11-2026/how-the-parties-are-positioned-ahead-of-coalition-negotiations"
-    },
-    {
-     "text": "That ground game is going to make a huge difference.",
-     "date": "2026-11-06",
-     "context": "On Labour's door-knocking (about 250,000 this campaign vs around 150,000 in 2023).",
-     "source": "RNZ",
-     "url": "https://www.rnz.co.nz/news/politics_election-2026/2385099/labour-s-chris-hipkins-is-quietly-confident-ahead-of-election-day"
-    },
-    {
-     "text": "David Seymour would be disastrous as a minister of finance for New Zealand. He'd make Ruth Richardson and Roger Douglas look moderate.",
-     "date": "2026-10-30",
-     "context": "In Dunedin, after Seymour said he might seek the finance portfolio.",
+     "text": "Ambition's a good thing. Barbara Edmonds is going to be the minister of finance in any government that Labour leads, and unlike Nicola Willis, she is going to be in the next Parliament.",
+     "date": "2026-10-31",
+     "context": "Auckland, after a rally, asked about Swarbrick's ambition for the finance role.",
      "source": "RNZ live blog",
-     "url": "https://www.rnz.co.nz/news/politics_election-2026/2231202/as-it-happened-election-campaign-30-october"
+     "url": "https://www.rnz.co.nz/news/politics_election-2026/2256972/as-it-happened-election-campaign-31-october"
     },
     {
-     "text": "Fundamentally, democracy is a contest of ideas.",
-     "date": "2026-10-25",
-     "context": "Responding to Opportunity's Future Generations Commissioner proposal.",
+     "text": "New Zealanders don't want more political arguments. They want a government that gets things done. That's why I'm committing to forming a Labour-led Government before Christmas and getting straight to work.",
+     "date": "2026-10-26",
+     "context": "Setting out Labour's first-week priorities on the first day of advance voting.",
      "source": "RNZ",
-     "url": "https://www.rnz.co.nz/news/politics_election-2026/2159477/enrolments-closed-advance-voting-begins-for-2026-election"
+     "url": "https://www.rnz.co.nz/news/politics_election-2026/2161375/chris-hipkins-promises-his-government-would-be-formed-by-christmas"
     },
     {
-     "text": "If you won't listen to the doctors and the nurses who are telling you the health system is in crisis, then you are never going to be able to fix it.",
-     "date": "2026-10-20",
-     "context": "Final Stuff leaders' debate, saying Luxon was 'in denial'.",
+     "text": "It is a clear violation of the very clear standards that I have set out for our MPs and candidates. Her position had become untenable.",
+     "date": "2026-10-23",
+     "context": "Hawke's Bay A&P show, on Leoni's resignation.",
      "source": "RNZ",
-     "url": "https://www.rnz.co.nz/news/politics_election-2026/2042865/chrises-clash-on-health-homelessness-cost-of-living-in-last-leaders-debate"
+     "url": "https://www.rnz.co.nz/news/politics_election-2026/2095491/labour-candidate-kerrin-leoni-resigns-over-gang-campaigning"
     },
     {
-     "text": "[National] think women should settle for being paid less than men. I don't.",
-     "date": "2026-10-14",
-     "context": "NZ Herald (NZME) leaders' debate with Chris Hipkins, 14 Oct evening, as reported in RNZ's analysis. Defending care and support workers after Luxon said Labour had not funded its pay equity promise. Bracketed word is RNZ's.",
+     "text": "I have no time for the gangs. They will not get any support from any government that I lead.",
+     "date": "2026-10-19",
+     "context": "Rejecting Oriini Kaipara's promise to 'restore mana' to Mongrel Mob members; he also said Labour would not support changes to the gang patch ban (RNZ).",
      "source": "RNZ",
-     "url": "https://www.rnz.co.nz/news/politics_election-2026/1912632/debate-doubts-does-anyone-believe-the-two-chrises"
+     "url": "https://www.rnz.co.nz/news/politics_election-2026/2018789/te-pati-maori-s-oriini-kaipara-on-gangs-i-see-whanau"
+    },
+    {
+     "text": "There's still a very high undecided vote, and we're focused on winning that vote.",
+     "date": "2026-10-13",
+     "context": "Asked if he was happy with Labour's polling after the 1News–Verian poll put Labour and National tied on 28%.",
+     "source": "1News",
+     "url": "https://www.1news.co.nz/2026/10/13/poll-hipkins-and-luxon-now-neck-and-neck-opportunity-on-track-for-10-mps/"
     },
     {
      "text": "#BREAKING: Labour will provide three free doctor's visits a year for everyone, delivered via a brand new Medicard and funded by a targeted tax on property profits, excluding the family home.",
@@ -2783,6 +2783,13 @@
    "note": null,
    "quotes": [
     {
+     "text": "Oh, very positive.",
+     "date": "2026-12-01",
+     "context": "Speaking at Wellington Airport on Tuesday 1 December after meeting Winston Peters and Shane Jones, as reported by RNZ.",
+     "source": "RNZ",
+     "url": "https://www.rnz.co.nz/news/politics_election-2026/2929809/very-positive-nz-first-and-act-leaders-sit-down-for-talks-in-wellington"
+    },
+    {
      "text": "The wild card is Opportunity.",
      "date": "2026-11-30",
      "context": "Speaking to RNZ about coalition talks with National, NZ First and Opportunity.",
@@ -2790,46 +2797,39 @@
      "url": "https://www.rnz.co.nz/news/politics_election-2026/2891276/david-seymour-hopeful-of-single-four-party-deal"
     },
     {
-     "text": "one document certainly binds people together and gives the public more certainty than multiple relationships and multiple documents",
-     "date": "2026-11-30",
-     "context": "Speaking to RNZ, arguing for a single four-party agreement.",
+     "text": "We have overlapping views while maintaining our distinct identity.",
+     "date": "2026-11-05",
+     "context": "At the Q+A People's Debate, after Swarbrick said she 'largely' agreed with him on an under-16 social media ban.",
      "source": "RNZ",
-     "url": "https://www.rnz.co.nz/news/politics_election-2026/2891276/david-seymour-hopeful-of-single-four-party-deal"
+     "url": "https://www.rnz.co.nz/news/politics_election-2026/2361857/reckless-and-foolish-shane-jones-weighs-in-on-michael-laws-in-final-campaign-debate"
     },
     {
-     "text": "it may well be necessary… unless there are four parties",
-     "date": "2026-11-27",
-     "context": "On Ryan Bridge TODAY, discussing whether a four-party government may be needed, recorded before the official results were released at 2pm. Wording is from an auto-generated transcript of the interview.",
-     "source": "Ryan Bridge TODAY",
-     "url": "https://www.youtube.com/watch?v=8T70QhoCZMI"
-    },
-    {
-     "text": "I do think that Chlöe would be bad, but the issue is not whether Chlöe's finance minister. The issue is whether our coalition is re-elected. That's what we're fighting for.",
-     "date": "2026-10-31",
-     "context": "Newmarket, Auckland, asked about Swarbrick as finance minister.",
+     "text": "Yes, I am, because you seem to be saying that there's absolutely no agency that a person has. Actually, people can choose.",
+     "date": "2026-10-27",
+     "context": "RNZ First Up, asked whether he stood by the view that people use a 'sob story' to excuse crime, amid claims linking abuse in state care to gangs (RNZ live blog).",
      "source": "RNZ live blog",
-     "url": "https://www.rnz.co.nz/news/politics_election-2026/2256972/as-it-happened-election-campaign-31-october"
+     "url": "https://www.rnz.co.nz/news/politics_election-2026/2174738/election-live-early-voting-open-with-less-than-two-weeks-to-election-day"
     },
     {
-     "text": "He doesn't know who he's talking to. I mean, he's got Chloe Swarbrick he's got to negotiate with. She's never been in government. Her party's never been in Cabinet. They don't know what they're doing.",
-     "date": "2026-10-26",
-     "context": "St Heliers, responding to Hipkins' promise of a government by Christmas (RNZ live blog).",
+     "text": "Instead of just learning about investment in a textbook, students will have real skin in the game.",
+     "date": "2026-10-24",
+     "context": "Announcing ACT's $500 investment account for every Year 11 student.",
+     "source": "ACT press release",
+     "url": "https://www.act.org.nz/news/act-will-give-students-a-stake-in-their-financial-education"
+    },
+    {
+     "text": "it's essential we don't have a change of government at this time and it's also essential, in my view, that the new coalition has more ACT in it so we can actually grapple with these challenges",
+     "date": "2026-10-20",
+     "context": "RNZ First Up interview; he said ACT's job was to ensure the coalition is re-elected (RNZ live blog).",
      "source": "RNZ live blog",
-     "url": "https://www.rnz.co.nz/news/politics_election-2026/2160626/as-it-happened-election-campaign-26-october"
+     "url": "https://www.rnz.co.nz/news/politics_election-2026/2031337/election-2026-live-new-poll-puts-opportunity-and-parliament-on-a-knife-edge"
     },
     {
-     "text": "Epsom has always had a strategy, but Epsom has never been only a strategy. You do actually have to want the job, and do the job, and be up there representing people day by day, whether you think it's to your electoral advantage or not.",
-     "date": "2026-10-22",
-     "context": "Epsom candidates' debate, replying to Paul Goldsmith's two-ticks pitch.",
+     "text": "But the reason we need an ACT party is to take these hard positions when nobody else will.",
+     "date": "2026-10-13",
+     "context": "On National not setting a date to raise the superannuation age (ACT would lift it three months a year to 67 by 2035)",
      "source": "RNZ",
-     "url": "https://www.rnz.co.nz/news/politics_election-2026/2090974/we-ve-got-to-do-things-differently-goldsmith-makes-his-plea-at-lively-epsom-debate"
-    },
-    {
-     "text": "If cashflow is tight, it's much harder to carry out essential repairs if the tax deduction is delayed for years.",
-     "date": "2026-10-14",
-     "context": "Announcing ACT's policy to let landlords offset rental losses against other income.",
-     "source": "RNZ",
-     "url": "https://www.rnz.co.nz/news/politics_election-2026/1888418/act-promises-tax-relief-for-landlords-with-offset-rental-losses"
+     "url": "https://www.rnz.co.nz/news/politics_election-2026/1865995/national-adamant-its-superannuation-stance-has-not-changed"
     },
     {
      "text": "ACT will finish the settlements and wind up the Waitangi Tribunal. The Waitangi Tribunal has been part of New Zealand's constitutional landscape for more than fifty years. It has made an important contribution, particularly in helping address historical grievances.",

@@ -5,7 +5,7 @@ from data import *
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.environ.get("OUT", os.path.dirname(HERE))  # repo root (tools/..)
 TZ = zoneinfo.ZoneInfo("Pacific/Auckland")
-UPDATED = "Tuesday 1 December 2026, 8:50am (NZDT)"
+UPDATED = "Wednesday 2 December 2026, 8:45am (NZDT)"
 e = html.escape
 MONTHS = "January February March April May June July August September October November December".split()
 
