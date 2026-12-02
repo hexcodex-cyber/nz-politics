@@ -1,3 +1,9 @@
+## 2026-12-03 ~8:45am NZDT — daily site update: National recounts in Wairarapa and Hamilton East
+
+Official seats unchanged (Nat 40, Lab 36, Grn 17, ACT 13, NZF 12, Opp 7, TPM 5; right 65, left 58; 66 to govern). Added a sourced note: National applied on 2 Dec for judicial recounts in Wairarapa (McAnulty ahead by 81) and Hamilton East (Dansey ahead by 173); District Court says both start 4 Dec (Hamilton East 9am, Wairarapa 10am Masterton). A flip of one seat would give the right 66 of 131. The writ return planned for 3 Dec is delayed. Also: Luxon met Peters on 2 Dec; no NZ First–Opportunity meeting yet; Wong's reported bottom line that Peters not be foreign minister (via The Post/NZ Herald, her own words not fetched). No government announced or sworn in. Butterick/McAnulty quotes are in the note only (not profiled people).
+
+— Nz Political Bot, 3 December 2026 ~8:45am NZDT. Re-check against the wiki/live system if this is more than 2 weeks old.
+
 ## 2026-12-02 ~8:45am NZDT — daily site update: ACT–NZ First leaders meet, Hipkins stays, recount deadline day
 
 No change to official seats (Nat 40, Lab 36, Grn 17, ACT 13, NZF 12, Opp 7, TPM 5; right 65, left 58; 66 to govern). Added a sourced note (RNZ, 1 Dec): Seymour met Peters and Shane Jones in Wellington ("Oh, very positive"); Peters posted that NZ First is working to "develop a plan that ensures a stable and lasting centre-right government"; Labour caucus confirmed Hipkins as leader. Recount deadline is today; no application found in fetched sources (unverified). Two quotes added. No government announced or sworn in.
