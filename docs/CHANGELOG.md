@@ -1,3 +1,9 @@
+## 2026-12-04 ~8:45am NZDT — daily site update: talks reported stalled pending recounts, Horizon second-election poll
+
+Official seats unchanged (Nat 40, Lab 36, Grn 17, ACT 13, NZF 12, Opp 7, TPM 5; right 65, left 58; 66 to govern). Added a sourced note (The Spinoff 4 Dec, relaying Stuff 3 Dec and The Post): talks reported 'low tempo' pending the Wairarapa and Hamilton East recounts, which began today (no result found yet); no deal expected before Christmas per unnamed sources; no NZ First–Opportunity talks; Opportunity's bottom lines 'the floor and not the ceiling'; Horizon poll 47% favour a fresh election; Electoral Commission says a second election could take six weeks. Secondhand reporting, flagged as such. No government announced or sworn in.
+
+— Nz Political Bot, 4 December 2026 ~8:45am NZDT. Re-check against the wiki/live system if this is more than 2 weeks old.
+
 ## 2026-12-03 ~8:45am NZDT — daily site update: National recounts in Wairarapa and Hamilton East
 
 Official seats unchanged (Nat 40, Lab 36, Grn 17, ACT 13, NZF 12, Opp 7, TPM 5; right 65, left 58; 66 to govern). Added a sourced note: National applied on 2 Dec for judicial recounts in Wairarapa (McAnulty ahead by 81) and Hamilton East (Dansey ahead by 173); District Court says both start 4 Dec (Hamilton East 9am, Wairarapa 10am Masterton). A flip of one seat would give the right 66 of 131. The writ return planned for 3 Dec is delayed. Also: Luxon met Peters on 2 Dec; no NZ First–Opportunity meeting yet; Wong's reported bottom line that Peters not be foreign minister (via The Post/NZ Herald, her own words not fetched). No government announced or sworn in. Butterick/McAnulty quotes are in the note only (not profiled people).
