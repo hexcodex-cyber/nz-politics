@@ -1,3 +1,9 @@
+## 2026-12-07 ~8:45am NZDT — daily site update: recounts confirm Labour in Wairarapa and Hamilton East; Luxon takes Finance
+
+Official seats unchanged (Nat 40, Lab 36, Grn 17, ACT 13, NZF 12, Opp 7, TPM 5; right 65, left 58; 66 to govern). Judicial recounts (5 Dec) kept both seats with Labour: Wairarapa McAnulty by 71 (was 81), Hamilton East Dansey by 189 (was 173); close-race margins updated. Writ expected 7 Dec (RNZ). Added a sourced note (RNZ 5 and 7 Dec, 1News 5 Dec, The Post 6 Dec): talks slow, NZ First and Opportunity yet to meet; Luxon reassigned 22 portfolios and holds Finance in the interim. One Seymour quote added (statement as reported by The Post). No government announced or sworn in.
+
+— Nz Political Bot, 7 December 2026 ~8:45am NZDT. Re-check against the wiki/live system if this is more than 2 weeks old.
+
 ## 2026-12-04 ~8:45am NZDT — daily site update: talks reported stalled pending recounts, Horizon second-election poll
 
 Official seats unchanged (Nat 40, Lab 36, Grn 17, ACT 13, NZF 12, Opp 7, TPM 5; right 65, left 58; 66 to govern). Added a sourced note (The Spinoff 4 Dec, relaying Stuff 3 Dec and The Post): talks reported 'low tempo' pending the Wairarapa and Hamilton East recounts, which began today (no result found yet); no deal expected before Christmas per unnamed sources; no NZ First–Opportunity talks; Opportunity's bottom lines 'the floor and not the ceiling'; Horizon poll 47% favour a fresh election; Electoral Commission says a second election could take six weeks. Secondhand reporting, flagged as such. No government announced or sworn in.

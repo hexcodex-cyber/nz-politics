@@ -78,8 +78,8 @@
    "leader_party": "labour",
    "trailer": "Mike Butterick",
    "trailer_party": "national",
-   "margin": 81,
-   "note": "Flipped from National (preliminary margin 139 the other way)"
+   "margin": 71,
+   "note": "Flipped from National (preliminary margin 139 the other way); judicial recount 5 Dec confirmed McAnulty, margin cut from 81 to 71"
   },
   {
    "electorate": "Hamilton East",
@@ -88,8 +88,8 @@
    "leader_party": "labour",
    "trailer": "Ryan Hamilton",
    "trailer_party": "national",
-   "margin": 173,
-   "note": "Flipped from National (preliminary margin 456 the other way)"
+   "margin": 189,
+   "note": "Flipped from National (preliminary margin 456 the other way); judicial recount 5 Dec confirmed Dansey, margin widened from 173 to 189"
   },
   {
    "electorate": "Takanini",
@@ -165,6 +165,12 @@
  "focus_note": "On the official count the right bloc (National + ACT + NZ First) has 65 seats in a 130-seat House, one short of the 66 needed to govern. Opportunity's seven seats would take the right to 72, or leave a 65–65 hung parliament if it sided with the left (Labour + Greens + Te Pāti Māori + Opportunity also total 65). National still has no list MPs, so a recount that flipped one of its electorates would shrink both National and the House.",
  "opportunity_tag": "needed by the right to govern",
  "developments": [
+  {
+   "date": "2026-12-05",
+   "text": "Recounts done, no seat change: District Court judicial recounts confirmed Labour holds both seats National challenged. Wairarapa (Judge K D Kelly, released Saturday 5 December): McAnulty 19,683 (-5), Butterick 19,612 (+5), margin 71 (was 81); the judge found 'minor variations' that could all be explained and said 'New Zealanders can be confident about the integrity of the vote counting process', returning Butterick's $1000 deposit. Hamilton East (Judge P R Kellar): Dansey 16,223, Hamilton 16,034, margin 189 (was 173). Butterick said he had not decided on his political future: 'a rushed decision is normally a poor decision'. RNZ says the writ is now expected to be returned on 7 December, formally completing the election. Official seats unchanged (Nat 40, Lab 36, Grn 17, ACT 13, NZF 12, Opp 7, TPM 5; right 65 of 130, 66 needed). Talks: The Post (6 December) says Luxon had formally met Wong and Peters only once each; Opportunity said it had been available every day to meet National; ACT and Opportunity chiefs of staff had met but not begun negotiating; NZ First and Opportunity had not met 'at any level'. Interim portfolios (RNZ, 7 December): on 6 December Luxon reallocated 22 portfolios left by departing ministers (1News names Willis, Bishop, Goldsmith, van Velden and Butterick, leaving office at the end of Tuesday 8 December) and takes Finance himself until a government forms. RNZ: no formal talks over the weekend; sources expect talks to speed up this week. No government announced or sworn in.",
+   "source": "RNZ / 1News / The Post",
+   "url": "https://www.rnz.co.nz/news/politics_election-2026/3028008/labour-retains-wairarapa-and-hamilton-east-electorates-following-recounts"
+  },
   {
    "date": "2026-12-04",
    "text": "The Spinoff Bulletin (4 December) summarising Stuff (3 December, Jenna Lynch, unnamed sources): coalition talks described as 'low tempo' and 'lethargic', little leader-to-leader contact, effectively stalled pending the Wairarapa and Hamilton East recounts (which began 9am and 10am today, 4 December; no result found yet). National itself says a flip is unlikely; some read the recounts as a stalling tactic (sources' view, unverified). Sources said no deal is expected before Christmas; no NZ First-Opportunity talks have taken place. The Post (via The Spinoff): Opportunity says its five bottom lines are 'the floor and not the ceiling', with conflicts over the Treaty Principles Bill, pay equity and electoral law changes. Horizon poll (1-2 December, 1,127 respondents, as reported by The Spinoff): 47% support a fresh election. Electoral Commission chair Simon Moore told The Post a second election could be run in six weeks rather than 14. Greens' Swarbrick told RNZ the party is prepared for a second election; 'A conversation is not a coalition' (quoted by The Spinoff). Official seats unchanged; no government announced or sworn in. Secondhand reporting; original articles not all fetched.",
