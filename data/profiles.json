@@ -1749,6 +1749,20 @@
    "note": null,
    "quotes": [
     {
+     "text": "It'll be tight, but I think we should really push on and try. But that's contingent upon all the other parties as well. I would love to have a deal done by Christmas. But equally, it takes four to tango in this case.",
+     "date": "2026-12-07",
+     "context": "Morning Report interview with RNZ on Monday 7 December about forming a government by Christmas, as quoted by The Post.",
+     "source": "The Post",
+     "url": "https://www.thepost.co.nz/politics/361130755/opportunity-wont-say-whether-government-christmas-possible"
+    },
+    {
+     "text": "I've seen some of the media reporting over the weekend, which was utter rubbish and total fabrication.",
+     "date": "2026-12-07",
+     "context": "Morning Report on Monday 7 December, responding to reports that coalition talks were slow.",
+     "source": "RNZ",
+     "url": "https://www.rnz.co.nz/news/politics_election-2026/3058844/reports-that-coalition-negotiations-are-slow-moving-utter-rubbish-christopher-luxon-says"
+    },
+    {
      "text": "I can reassure you that won't happen. National won't be talking to the Greens.",
      "date": "2026-11-30",
      "context": "Asked on Monday 30 November about Green co-leader Chloe Swarbrick not ruling out working with National, as reported in RNZ's live updates of 1 December.",
@@ -1756,46 +1770,32 @@
      "url": "https://www.rnz.co.nz/news/politics_election-2026/2917272/election-live-updates-national-act-nz-first-and-opportunity-talks-continue"
     },
     {
-     "text": "We had a very positive, very constructive conversation.",
-     "date": "2026-11-10",
-     "context": "Speaking to reporters before National's caucus on Tuesday, about his hour-long Monday-night meeting with Opportunity leader Qiulae Wong in his office. Luxon had repeatedly ruled out working with Opportunity during the campaign.",
+     "text": "It's going to be Nicola Willis, and that's non-negotiable.",
+     "date": "2026-10-30",
+     "context": "Speaking to media after a motorway sod turning, after Seymour said he might seek the finance portfolio.",
      "source": "RNZ",
-     "url": "https://www.rnz.co.nz/news/politics_election-2026/2488950/very-constructive-conversation-luxon-holds-hour-long-meeting-with-opportunity-s-qiulae-wong"
+     "url": "https://www.rnz.co.nz/news/politics_election-2026/2241423/act-leader-david-seymour-downplays-finance-minister-ambitions"
     },
     {
-     "text": "It's a very tight election. It risks creating confusion amongst the voters, and actually it's the thing that actually could create a Labour coalition government. And that's not what we want to see.",
-     "date": "2026-10-31",
-     "context": "Howick Village Market, on the Mowbray split-vote site and the ACT/NZ First-approved overhang ad.",
-     "source": "RNZ live blog",
-     "url": "https://www.rnz.co.nz/news/politics_election-2026/2256972/as-it-happened-election-campaign-31-october"
-    },
-    {
-     "text": "People have had plenty of time. We've signalled it well in advance, all year.",
-     "date": "2026-10-26",
-     "context": "Saying he would be comfortable if enrolment ended up lower than in 2023 (RNZ live blog).",
-     "source": "RNZ live blog",
-     "url": "https://www.rnz.co.nz/news/politics_election-2026/2160626/as-it-happened-election-campaign-26-october"
-    },
-    {
-     "text": "Not every senior can - or wants to - move to a retirement village. New Zealand needs many more low cost, affordable pensioner housing units.",
-     "date": "2026-10-22",
-     "context": "Announcing National's housing pledge for older people at Pacific Lakes Retirement Village, Papamoa.",
+     "text": "You've seen the Electoral Commission bombard everybody with advertising. I think they've had almost a doubling of advertising around voter turnout and voter enrolment.",
+     "date": "2026-10-25",
+     "context": "Rejecting claims the earlier enrolment deadline disenfranchised voters, on the final day to enrol.",
      "source": "RNZ",
-     "url": "https://www.rnz.co.nz/news/politics_election-2026/2074549/national-promises-more-affordable-homes-for-older-people"
+     "url": "https://www.rnz.co.nz/news/politics_election-2026/2147586/national-leader-christopher-luxon-labour-s-chris-hipkins-urge-voters-to-enrol"
     },
     {
-     "text": "No, we want to make sure that businesses actually take a chance on young people, and it's one of the ways that they might just step out and actually take a chance on a young person.",
-     "date": "2026-10-17",
-     "context": "Asked on Saturday morning whether the Greens' plan to abolish the training wage would help apprentices.",
-     "source": "RNZ",
-     "url": "https://www.rnz.co.nz/news/politics_election-2026/1968685/greens-propose-to-abolish-training-wage"
-    },
-    {
-     "text": "Chris Hipkins is the solution to the problems that Chris Hipkins created",
-     "date": "2026-10-13",
-     "context": "Reacting to the same 1News–Verian poll; 1News reported he said New Zealanders did not think this.",
+     "text": "We know that what we've been doing is the right stuff. We just want more time, and we need another three years to get the job done.",
+     "date": "2026-10-20",
+     "context": "Campaigning on the day the India FTA came into force, asked about the 1News–Verian poll.",
      "source": "1News",
-     "url": "https://www.1news.co.nz/2026/10/13/poll-hipkins-and-luxon-now-neck-and-neck-opportunity-on-track-for-10-mps/"
+     "url": "https://www.1news.co.nz/2026/10/20/poll-national-jumps-leaving-labours-position-perilous/"
+    },
+    {
+     "text": "They were in the room where it happened, as Hamilton would say, and I'm not quite sure what they're banging on about today, because that is not quite right.",
+     "date": "2026-10-14",
+     "context": "Responding to coalition partner NZ First's fast-track housing policy, which he called 'quite bizarre' because it was already law.",
+     "source": "RNZ",
+     "url": "https://www.rnz.co.nz/news/politics_election-2026/1887394/nz-first-wants-to-change-fast-track-regime-to-save-kiwis-suffering-through-developments"
     },
     {
      "text": "We've been doing a big turnaround, we've been fixing a lot of the basics. We now have an opportunity, as this recovery comes through, not just to watch it come through but to actually shape the future of this country...",

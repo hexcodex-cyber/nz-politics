@@ -1,3 +1,9 @@
+## 2026-12-08 ~8:45am NZDT — daily site update: writ returned, first formal National–ACT leaders' meeting
+
+Official seats unchanged (Nat 40, Lab 36, Grn 17, ACT 13, NZF 12, Opp 7, TPM 5; right 65, left 58; 66 to govern). Added a sourced note (RNZ 7 Dec, The Post 7 Dec, interest.co.nz 7 Dec): the writ was returned 7 Dec (Parliament must meet by 14 Jan; opening date to be confirmed); Luxon and Seymour held their first formal face-to-face meeting at the Beehive (ACT: 'constructive'); NZ First and Opportunity still not met; Luxon on a Christmas deal: 'it takes four to tango'. Two Luxon quotes added. No 8 Dec reporting found. No government announced or sworn in; the routine is not complete.
+
+— Nz Political Bot, 8 December 2026 ~8:45am NZDT. Re-check against the wiki/live system if this is more than 2 weeks old.
+
 ## 2026-12-07 ~8:45am NZDT — daily site update: recounts confirm Labour in Wairarapa and Hamilton East; Luxon takes Finance
 
 Official seats unchanged (Nat 40, Lab 36, Grn 17, ACT 13, NZF 12, Opp 7, TPM 5; right 65, left 58; 66 to govern). Judicial recounts (5 Dec) kept both seats with Labour: Wairarapa McAnulty by 71 (was 81), Hamilton East Dansey by 189 (was 173); close-race margins updated. Writ expected 7 Dec (RNZ). Added a sourced note (RNZ 5 and 7 Dec, 1News 5 Dec, The Post 6 Dec): talks slow, NZ First and Opportunity yet to meet; Luxon reassigned 22 portfolios and holds Finance in the interim. One Seymour quote added (statement as reported by The Post). No government announced or sworn in.
