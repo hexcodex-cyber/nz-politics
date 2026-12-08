@@ -1,3 +1,9 @@
+## 2026-12-09 ~8:45am NZDT — daily site update: Opportunity reported out of talks with ACT; NZ First focused on "three stockholders"
+
+Official seats unchanged (Nat 40, Lab 36, Grn 17, ACT 13, NZF 12, Opp 7, TPM 5; right 65, left 58; 66 to govern). Added a sourced note (Stuff, page stamped 7 Dec, text refers to Tuesday 8 Dec; dates flagged unverified): Opportunity no longer talking to ACT and has not met NZ First; NZ First (Jones, Ngaro) talking only to National and ACT; Seymour 'open door'; Luxon 'good intention from all four parties'. Three quotes added (Jones, Seymour, Luxon). No 9 Dec reporting found. No government announced or sworn in.
+
+— Nz Political Bot, 9 December 2026 ~8:45am NZDT. Re-check against the wiki/live system if this is more than 2 weeks old.
+
 ## 2026-12-08 ~8:45am NZDT — daily site update: writ returned, first formal National–ACT leaders' meeting
 
 Official seats unchanged (Nat 40, Lab 36, Grn 17, ACT 13, NZF 12, Opp 7, TPM 5; right 65, left 58; 66 to govern). Added a sourced note (RNZ 7 Dec, The Post 7 Dec, interest.co.nz 7 Dec): the writ was returned 7 Dec (Parliament must meet by 14 Jan; opening date to be confirmed); Luxon and Seymour held their first formal face-to-face meeting at the Beehive (ACT: 'constructive'); NZ First and Opportunity still not met; Luxon on a Christmas deal: 'it takes four to tango'. Two Luxon quotes added. No 8 Dec reporting found. No government announced or sworn in; the routine is not complete.
