@@ -1749,6 +1749,13 @@
    "note": null,
    "quotes": [
     {
+     "text": "It will take as long as it takes, but not longer than it needs either.",
+     "date": "2026-12-09",
+     "context": "At Wellington Airport on Wednesday 9 Dec, on how fast a government will form, as reported by RNZ.",
+     "source": "RNZ",
+     "url": "https://www.rnz.co.nz/news/politics_election-2026/3110013/parties-negotiating-to-form-next-government-yet-to-sit-down-for-single-four-way-meeting"
+    },
+    {
      "text": "It'll be tight, but I think we should really push on and try. But that's contingent upon all the other parties as well. I would love to have a deal done by Christmas. But equally, it takes four to tango in this case.",
      "date": "2026-12-07",
      "context": "Morning Report interview with RNZ on Monday 7 December about forming a government by Christmas, as quoted by The Post.",
@@ -1756,46 +1763,39 @@
      "url": "https://www.thepost.co.nz/politics/361130755/opportunity-wont-say-whether-government-christmas-possible"
     },
     {
-     "text": "I've seen some of the media reporting over the weekend, which was utter rubbish and total fabrication.",
-     "date": "2026-12-07",
-     "context": "Morning Report on Monday 7 December, responding to reports that coalition talks were slow.",
+     "text": "Get your A into G and get down to the polling booth.",
+     "date": "2026-11-04",
+     "context": "At a rally at the Hawke's Bay Club at the end of the first day of National's final bus tour.",
      "source": "RNZ",
-     "url": "https://www.rnz.co.nz/news/politics_election-2026/3058844/reports-that-coalition-negotiations-are-slow-moving-utter-rubbish-christopher-luxon-says"
+     "url": "https://www.rnz.co.nz/news/politics/2340351/all-aboard-christopher-luxon-s-final-campaign-push-on-the-big-blue-bus"
     },
     {
-     "text": "It'll be hard, but you know, there's actually good intention from all four parties.",
-     "date": "2026-12-07",
-     "context": "Newstalk ZB, Monday 7 Dec, on coalition talks possibly finishing by Christmas, as quoted by Stuff.",
-     "source": "Stuff",
-     "url": "https://www.stuff.co.nz/politics/361068470/opportunity-goes-quiet-not-talking-act-or-nz-first"
-    },
-    {
-     "text": "I can reassure you that won't happen. National won't be talking to the Greens.",
-     "date": "2026-11-30",
-     "context": "Asked on Monday 30 November about Green co-leader Chloe Swarbrick not ruling out working with National, as reported in RNZ's live updates of 1 December.",
+     "text": "I've got no idea what he's talking about. Maybe he's trying to cosplay Pete Hegseth or something.",
+     "date": "2026-10-27",
+     "context": "Asked in Christchurch about NZ First candidate Ron Mark's ad blaming 'woke' DEI for the HMNZS Manawanui sinking; he did not rule Mark out as defence minister.",
      "source": "RNZ",
-     "url": "https://www.rnz.co.nz/news/politics_election-2026/2917272/election-live-updates-national-act-nz-first-and-opportunity-talks-continue"
+     "url": "https://www.rnz.co.nz/news/politics_election-2026/2190966/nz-first-candidate-ron-mark-blames-woke-b-t-for-hmnz-manawanui-sinking"
     },
     {
-     "text": "I don't want people being complacent and sleepwalking into this election.",
-     "date": "2026-10-29",
-     "context": "Media stand-up in Auckland, denying the post meant he was panicking (RNZ live blog).",
+     "text": "It's a crime issue, law and order issue, not a race issue.",
+     "date": "2026-10-23",
+     "context": "Rejecting Hipkins' claim that racism was a factor in the Leoni affair (RNZ live blog).",
      "source": "RNZ live blog",
-     "url": "https://www.rnz.co.nz/news/politics_election-2026/2211554/as-it-happened-election-campaign-29-october"
+     "url": "https://www.rnz.co.nz/news/politics_election-2026/2092159/as-it-happened-election-campaign-23-october"
     },
     {
-     "text": "Not every senior can - or wants to - move to a retirement village. New Zealand needs many more low cost, affordable pensioner housing units.",
-     "date": "2026-10-22",
-     "context": "Announcing National's housing pledge for older people at Pacific Lakes Retirement Village, Papamoa.",
+     "text": "I'm hoping that we can get something put together before Christmas - would be ideal. But frankly, it'll take as long as it takes.",
+     "date": "2026-10-19",
+     "context": "RNZ Morning Report weekly interview, asked whether coalition talks would be finished by Christmas. He said formal talks would probably wait for the official count on 27 November (RNZ).",
      "source": "RNZ",
-     "url": "https://www.rnz.co.nz/news/politics_election-2026/2074549/national-promises-more-affordable-homes-for-older-people"
+     "url": "https://www.rnz.co.nz/news/politics_election-2026/2017956/coalition-by-christmas-don-t-bet-on-it"
     },
     {
-     "text": "It's going to kill our economy. It's going to add a lot of costs. It's going to slow down and suck out our recovery.",
-     "date": "2026-10-14",
-     "context": "NZ Herald (NZME) leaders' debate with Chris Hipkins, 14 Oct evening, as reported in RNZ's analysis. On Labour's proposed capital gains tax.",
-     "source": "RNZ",
-     "url": "https://www.rnz.co.nz/news/politics_election-2026/1912632/debate-doubts-does-anyone-believe-the-two-chrises"
+     "text": "There's no doubt about it. It'll be a very, very tight election, and my message is very simple. You know, if you want National policies, if you want National ministers, and if you want a National government, party vote National.",
+     "date": "2026-10-13",
+     "context": "Responding to the 1News–Verian poll (8–12 Oct) that put National and Labour tied on 28%.",
+     "source": "1News",
+     "url": "https://www.1news.co.nz/2026/10/13/poll-hipkins-and-luxon-now-neck-and-neck-opportunity-on-track-for-10-mps/"
     },
     {
      "text": "We've been doing a big turnaround, we've been fixing a lot of the basics. We now have an opportunity, as this recovery comes through, not just to watch it come through but to actually shape the future of this country...",
@@ -2783,6 +2783,13 @@
    "note": null,
    "quotes": [
     {
+     "text": "We're in dialogue with two out of the other three - I'd say that's a majority.",
+     "date": "2026-12-09",
+     "context": "Speaking from Auckland on Wednesday 9 Dec about the four parties not yet meeting together, as reported by RNZ.",
+     "source": "RNZ",
+     "url": "https://www.rnz.co.nz/news/politics_election-2026/3110013/parties-negotiating-to-form-next-government-yet-to-sit-down-for-single-four-way-meeting"
+    },
+    {
      "text": "We have an open door. Look, they're new to this so we're giving them the time and the space they need.",
      "date": "2026-12-07",
      "context": "Told Stuff on Monday 7 Dec about Opportunity, which he said had not been in touch for a while.",
@@ -2790,32 +2797,25 @@
      "url": "https://www.stuff.co.nz/politics/361068470/opportunity-goes-quiet-not-talking-act-or-nz-first"
     },
     {
-     "text": "We've worked through hundreds of policies across our respective election platforms, identifying areas of agreement and where further work is required.",
-     "date": "2026-12-06",
-     "context": "ACT statement on staff-level coalition talks, as reported by The Post on 6 December 2026 (statement date not given).",
-     "source": "The Post",
-     "url": "https://www.thepost.co.nz/politics/361129869/slow-mark-how-years-coalition-talks-compare-previous-elections"
+     "text": "The government barely survived, it must now put its best foot forward in every step.",
+     "date": "2026-11-09",
+     "context": "After the election, telling Stuff that National must recognise the voters' message and let its coalition partners play a bigger role, and expressing interest in the finance portfolio. Quoted here from the BBC's report of those remarks.",
+     "source": "BBC",
+     "url": "https://www.bbc.com/news/articles/cqvgj2gjdn40o"
     },
     {
-     "text": "Our first job is to keep Labour out of government. Our second job is to keep Labour's ideas out of National, which is a bigger job than we've realised.",
-     "date": "2026-11-06",
-     "context": "ACT's closing pitch on election eve.",
-     "source": "The Post",
-     "url": "https://www.thepost.co.nz/politics/361112787/parties-make-final-pitch-voters-rolling-storm-threatens-turnout"
-    },
-    {
-     "text": "Those MPs count just as much as extra National MPs. It's the size of the coalition that matters. So there's no risk to putting your party vote with ACT, you're still helping re-elect the coalition.",
+     "text": "Look, I try not to be the rooster taking credit for the sunrise. It's important not to try measuring up the curtains before you've looked out the window, where you'll see that people are just starting to vote and make up their mind.",
      "date": "2026-10-29",
-     "context": "Public meeting at West Melton, Canterbury, telling supporters not to vote National to 'play it safe'.",
+     "context": "On ACT's 10.1% in the RNZ–Reid Research poll, some of whose movements he called an 'outlier'.",
      "source": "RNZ",
-     "url": "https://www.rnz.co.nz/news/politics_election-2026/2229576/david-seymour-says-don-t-vote-national-to-play-it-safe-act-vote-will-grow-right-bloc"
+     "url": "https://www.rnz.co.nz/news/politics_election-2026/2211553/rnz-reid-research-poll-national-below-disastrous-2020-result-as-opportunity-surges"
     },
     {
-     "text": "There are some things that will go ahead, others that won't. Just like the last three years.",
+     "text": "If we want to help people suffering from poverty, violence and drugs, then we should help the people, not salute the institutions, let alone try to raise money from them.",
      "date": "2026-10-25",
-     "context": "Asked what parts of National's 100-day plan ACT would agree to.",
-     "source": "RNZ",
-     "url": "https://www.rnz.co.nz/news/politics_election-2026/2159477/enrolments-closed-advance-voting-begins-for-2026-election"
+     "context": "Auckland media stand-up on candidates campaigning with gangs (RNZ live blog).",
+     "source": "RNZ live blog",
+     "url": "https://www.rnz.co.nz/news/politics_election-2026/2140113/as-it-happened-election-campaign-25-october"
     },
     {
      "text": "There's no limit to what you can achieve if you don't care who takes the credit.",
