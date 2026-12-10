@@ -1,3 +1,9 @@
+## 2026-12-11 ~8:45am NZDT — daily site update: National meets ACT and NZ First in lengthy sessions; Opportunity also meeting National
+
+Official seats unchanged (Nat 40, Lab 36, Grn 17, ACT 13, NZF 12, Opp 7, TPM 5; right 65, left 58; 66 to govern). Added a sourced note (RNZ, 10 Dec, 11:49am): National–ACT leaders met Mon/Tue; National and NZ First MPs and staff met Thursday; Opportunity says it met National several times; four parties still not together. One Wong quote added. No government announced or sworn in.
+
+— Nz Political Bot, 11 December 2026 ~8:45am NZDT. Re-check against the wiki/live system if this is more than 2 weeks old.
+
 ## 2026-12-10 ~8:45am NZDT — daily site update: RNZ reports no four-way meeting yet; Luxon 'good progress'
 
 Official seats unchanged (Nat 40, Lab 36, Grn 17, ACT 13, NZF 12, Opp 7, TPM 5; right 65, left 58; 66 to govern). Added a sourced note (RNZ, 9 Dec, 4:10pm): the four parties have not met together; Seymour has spoken only with National and NZ First, says a Christmas deal needs people to 'work faster' and expects to meet Luxon this week; Luxon and Simeon Brown in Wellington, 'good progress', 'no blow-by-blow'. Two quotes added (Seymour, Luxon). No government announced or sworn in.
