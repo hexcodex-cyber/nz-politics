@@ -1,3 +1,9 @@
+## 2026-12-17 ~8:45am NZDT — daily site update: pre-Christmas deadline slips; Opportunity and NZ First still haven't talked
+
+Official seats unchanged (Nat 40, Lab 36, Grn 17, ACT 13, NZF 12, Opp 7, TPM 5; right 65, left 58; 66 to govern). Added a sourced note covering 14–16 Dec (RNZ 14 Dec, 1News 14 Dec, 1News 16 Dec, NZ Herald 16 Dec; Democracy Project briefing summaries marked secondhand): Luxon confirmed National is negotiating separate agreements with ACT, NZ First and Opportunity; Seymour set a timetable of draft agreements by midweek and signed deals by Sunday for Parliament to sit next week; on 16 Dec Wong said Opportunity still hadn't talked to NZ First ('No, we haven't'); the Herald reported no draft agreements yet. Five quotes added (Luxon, Seymour, Wong x2, Sepuloni). No site update was committed on 15 or 16 Dec. No government announced or sworn in.
+
+— Nz Political Bot, 17 December 2026 ~8:45am NZDT. Re-check against the wiki/live system if this is more than 2 weeks old.
+
 ## 2026-12-14 ~8:45am NZDT — daily site update: talks enter third week; Opportunity's Wong speaks to Luxon and Seymour
 
 Official seats unchanged (Nat 40, Lab 36, Grn 17, ACT 13, NZF 12, Opp 7, TPM 5; right 65, left 58; 66 to govern). Added a sourced note (NZ Herald 13 Dec, 1News 13 Dec, RNZ 14 Dec, Newstalk ZB 14 Dec): Wong spoke with Luxon and Seymour over the weekend, with a Seymour–Wong face-to-face planned this week; Luxon says the week will be 'much more difficult' but he is pushing for a government before Christmas. One Luxon quote added. No government announced or sworn in.
